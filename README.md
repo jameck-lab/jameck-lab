@@ -20,7 +20,8 @@
   <!-- VBA -->
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualbasic/visualbasic-original.svg" width="40" height="40" alt="VBA" />
   <!-- Bash -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" width="40" height="40" alt="Bash" />
+  <img src="https://cdn.simpleicons.org/gnubash/FFFFFF"
+     width="40" height="40" alt="Bash" />
 </p>
 
 ### Infrastructure
