@@ -1,7 +1,7 @@
 ## Hi there. I'm Minato. 👋
 
 ## About Me 🐶
-インフラエンジニア(Linux,AWS,terraform)、プログラミング(Python,VBA)
+インフラエンジニア、プログラミング
 
 現役IT職(2021/04～)、早稲田大学卒、MENSA会員
 
