@@ -2,6 +2,7 @@
 
 ## About Me 🐶
 インフラエンジニア(Linux,AWS,terraform)、プログラミング(Python,VBA)
+
 現役IT職(2021/04～)、早稲田大学卒、MENSA会員
 
 - 🏅専門分野 AWS,Linux
