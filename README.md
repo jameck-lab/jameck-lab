@@ -3,7 +3,9 @@
 ## About Me 🐶
 インフラエンジニア、プログラミング
 
-現役IT職(2021/04～)、早稲田大学卒、MENSA会員
+- IT Engineer since April 2021
+- 早稲田大学卒業
+- MENSA会員
 
 - 🏅専門分野 AWS,Linux
 - 🌱資格 AWS CCP,基本情報技術者試験
@@ -12,28 +14,33 @@
 ## 🔧 Tech Stack
 
 ### Languages
+
 <p>
-  <!-- Python -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" height="40" alt="Python" />
-  <!-- JavaScript -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40" height="40" alt="JavaScript" />
-  <!-- VBA -->
+  <img src="https://skillicons.dev/icons?i=python" width="40" height="40" alt="Python" />
+  <img src="https://skillicons.dev/icons?i=js" width="40" height="40" alt="JavaScript" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualbasic/visualbasic-original.svg" width="40" height="40" alt="VBA" />
-  <!-- Bash -->
-  <img src="https://cdn.simpleicons.org/gnubash/FFFFFF"
-     width="40" height="40" alt="Bash" />
+  <img src="https://skillicons.dev/icons?i=bash" width="40" height="40" alt="Bash" />
 </p>
 
-### Infrastructure
+### Cloud Platforms
 
 <p>
-  <!-- AWS -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="50" height="50" alt="AWS" />
-  <!-- Azure -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original.svg" width="50" height="50" alt="Azure" />
-  <!-- terraform -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/terraform/terraform-original.svg" width="40" height="40" alt="Terraform" />
+  <img src="https://skillicons.dev/icons?i=aws" width="40" height="40" alt="AWS" />
+  <img src="https://skillicons.dev/icons?i=azure" width="40" height="40" alt="Azure" />
 </p>
+
+### Infrastructure as Code
+
+<p>
+  <img src="https://skillicons.dev/icons?i=terraform" width="40" height="40" alt="Terraform" />
+</p>
+
+### ⚙️ Technical Expertise
+
+- **Cloud Infrastructure** — AWS / Azure
+- **Server Infrastructure** — Linux
+- **Software Development** — Python / JavaScript / VBA
+- **Automation** — Shell Scripting / Web Automation
 
 <!--
 **jameck-lab/jameck-lab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
